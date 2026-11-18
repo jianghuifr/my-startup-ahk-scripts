@@ -1,0 +1,25 @@
+*
+!.gitignore
+!.gitattributes
+!startup.ahk
+!startup/
+!startup/**
+!tools/
+!tools/**
+!assets/
+!assets/**
+
+# runtime files, per machine - never commit
+state.ini
+state.ini.tmp
+error.log
+error.old.log
+
+# StageManager verification output (reproducible from the scripts above)
+tools/lead-check/accept-runs/
+tools/lead-check/*.out
+tools/stage-verify/*.log
+tools/stage-verify/spike/*.log
+tools/stage-verify/*.hwnds
+tools/stage-verify/run.*.txt
+tools/stage-verify/crash-engine.ready
