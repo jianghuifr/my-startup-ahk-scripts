@@ -1,5 +1,5 @@
 ; =============================================================================
-; shell.ahk -- Shell.Application helpers shared by HotKeys.ahk and Explorer.ahk
+; shell.ahk -- Shell.Application helpers shared by HotKeys.ahk
 ; -----------------------------------------------------------------------------
 ; Several Explorer tabs can share one HWND, so a window handle alone is
 ; ambiguous.  Shell_WindowForHwnd() prefers the tab whose folder path equals the
