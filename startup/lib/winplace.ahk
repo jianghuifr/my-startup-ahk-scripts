@@ -244,12 +244,6 @@ WP_IsManageable(rule, hwnd) {
     if (!WP_IsTrackable(hwnd))
         return false
 
-    ; The stage manager parks windows off screen and owns their geometry until it
-    ; brings them back; an enforced rule must not drag them back in between.
-    ; (The property is set with SetPropW and is absent for every other window.)
-    if (DllCall("GetPropW", "Ptr", hwnd, "WStr", "AHK_Stage_Parked", "Ptr"))
-        return false
-
     cls := ""
     try
         cls := WinGetClass("ahk_id " hwnd)
